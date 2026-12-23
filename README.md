@@ -112,7 +112,7 @@ This project builds the new infrastructure: the network, servers, databases, and
 
 ## Cost
 
-I ran the stack for under an hour, then destroyed it. I set an AWS Budgets alert at $1 first. My AWS bill shows $0.00 for December as of Dec 22 (billing can lag by a day).
+I ran the stack for under an hour, then destroyed it. I set an AWS Budgets alert at $1 first. My usage showed about .50 cents for my RDS usage and my December 2026 bill shows $0.00.
 
 ## What I would improve
 
